@@ -1,7 +1,6 @@
-<div align="center">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/readme-header-dark.svg"><img src="assets/readme/readme-header-light.svg" width="880" alt="AI Product Portfolio: agentic AI products, RAG pipelines and model evaluation."></picture></p>
 
-# AI Product Portfolio
-### Lashawn Fofung · Technical Product Manager
+<div align="center">
 
 **I spec, prototype, and build AI products — and I can explain the trade-offs to both engineers and executives.**
 
@@ -13,6 +12,25 @@ MBA, IT Management · PMP · CSPO · CSM · Oracle OCI Generative AI Professiona
 [![GitHub](https://img.shields.io/badge/All_Repos-Profile-181717?style=flat&logo=github&logoColor=white)](https://github.com/LashawnFofung)
 
 </div>
+
+## Quick Tour
+
+Dark blue cards are shipped AI products. Light blue cards are the evidence and strategy behind them.
+
+<table>
+<tr>
+<td><a href="https://github.com/LashawnFofung/Wayfair-Agentic-BI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-01-agentic-bi-dark.svg"><img src="assets/readme/card-01-agentic-bi-light.svg" width="420" alt="Agentic BI: Multi-agent system design and PRDs. AI product."></picture></a></td>
+<td><a href="https://github.com/LashawnFofung/ai-content-ops-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-02-ai-content-ops-agent-dark.svg"><img src="assets/readme/card-02-ai-content-ops-agent-light.svg" width="420" alt="AI Content Ops Agent: 8 stages, 5 approval gates. AI product."></picture></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/LashawnFofung/AI-Powered-Document-Automation-Platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-03-document-automation-platform-dark.svg"><img src="assets/readme/card-03-document-automation-platform-light.svg" width="420" alt="Document Automation Platform: Top 10% award. AI product."></picture></a></td>
+<td><a href="#-model-evaluation--evidence-based-decisions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-04-model-evaluation-dark.svg"><img src="assets/readme/card-04-model-evaluation-light.svg" width="420" alt="Model Evaluation: Benchmark before choosing. Evidence."></picture></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/LashawnFofung/RAG-Pipelines"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-05-rag-build-series-dark.svg"><img src="assets/readme/card-05-rag-build-series-light.svg" width="420" alt="RAG Build Series: Basic chatbot to routing POC. Build."></picture></a></td>
+<td><a href="https://github.com/LashawnFofung/Digital-Product-AI-Strategy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-06-ai-product-strategy-dark.svg"><img src="assets/readme/card-06-ai-product-strategy-light.svg" width="420" alt="AI Product Strategy: Personalization Gen Z can trust. Strategy."></picture></a></td>
+</tr>
+</table>
 
 ---
 
@@ -41,7 +59,7 @@ Most AI portfolios show either code or slide decks. This one shows both, because
 | **AI Document Automation Platform** 🏆 | Production-ready IDP: OCR + RAG + structured extraction | Python · LlamaIndex · FAISS · PaddleOCR · Gradio | [Repo](https://github.com/LashawnFofung/AI-Powered-Document-Automation-Platform) |
 | **Embedding Model Scorecard** | Benchmarking speed vs. quality | MiniLM · BGE · E5 | [Report](https://github.com/LashawnFofung/AI-Powered-Document-Automation-Platform/blob/main/Technical%20Evaluation%20Reports/Embedding%20Model%20Scorecard%20Analysis.pdf) |
 | **LLM Comparison for RAG** | Evidence-based model selection | LLM benchmarking | [Report](https://github.com/LashawnFofung/AI-Powered-Document-Automation-Platform/blob/main/Technical%20Evaluation%20Reports/Comparative%20Analysis%20of%20Large%20Language%20Models%20%20for%20Retrieval-Augmented%20Generation%20%28RAG%29.pdf) |
-| **Metadata-Aware RAG Chatbot** | Solving "blob" PDFs with boundary detection + intent routing | Gemini 2.0 Flash · BGE · Gradio | [Notebook](https://github.com/LashawnFofung/RAG-Pipelines/blob/main/Gradio/Task_Full_RAG_Pipeline_with_Interactive_Gradio_Chatbot.ipynb) |
+| **Metadata-Aware RAG Chatbot** | Solving "blob" PDFs with boundary detection + intent routing | Gemini 2.0 Flash · BGE · Gradio | [Notebook](https://github.com/LashawnFofung/RAG-Pipelines/blob/main/Gradio/full_rag_pipeline_with_interactive_gradio_chatbot.ipynb) |
 | **News Corp: AI for Gen Z Trust** | User research → AI feature strategy → KPIs | Research · Strategy | [Repo](https://github.com/LashawnFofung/Digital-Product-AI-Strategy) |
 
 ---
@@ -116,11 +134,11 @@ A hands-on progression from a basic chatbot to a production-style, metadata-awar
 
 | # | Build | What It Adds | Key Tech |
 |---|---|---|---|
-| 1 | [Simple Chatbot with LlamaIndex](https://github.com/LashawnFofung/RAG-Pipelines/blob/main/src/Task_Build_a_Simple_Chatbot_with_LlamaIndex.ipynb) | The foundation: user input → model reply | LlamaIndex · Gemini API |
-| 2 | [Build & Optimize a RAG Pipeline](https://github.com/LashawnFofung/RAG-Pipelines/blob/main/src/Task_Build_and_Optimize_a_RAG_Pipeline_for_Document_Retrieval.ipynb) | Semantic retrieval over a dense financial PDF, including calculations | PyMuPDF · MiniLM-L6-v2 · Gemini 2.5 Flash |
-| 3 | [Advanced PDF Retrieval & Optimization](https://github.com/LashawnFofung/RAG-Pipelines/blob/main/src/Task_Advanced_PDF_Retrieval_and_Optimization_with_LlamaIndex.ipynb) | Higher recall and precision via query expansion, hybrid search (vector + BM25), and cross-encoder reranking | LlamaIndex · BM25 · Sentence Transformers |
-| 4 | [Interactive RAG Chatbot](https://github.com/LashawnFofung/RAG-Pipelines/blob/main/src/Optimized_RAG_Pipeline_with_An_Interactive_RAG_Chatbot_for_Document_Retrieval.ipynb) | Multi-turn conversation with memory | LlamaIndex ChatEngine · Gemini 2.5 Flash |
-| 5 | [Full RAG Pipeline with Gradio Chatbot](https://github.com/LashawnFofung/RAG-Pipelines/blob/main/Gradio/Task_Full_RAG_Pipeline_with_Interactive_Gradio_Chatbot.ipynb) | Metadata-aware routing for merged multi-document PDFs, plus a web UI | Gemini 2.0 Flash · BGE-small · Gradio |
+| 1 | [Simple Chatbot with LlamaIndex](https://github.com/LashawnFofung/RAG-Pipelines/blob/main/src/build_a_simple_chatbot_with_llamaindex.ipynb) | The foundation: user input → model reply | LlamaIndex · Gemini API |
+| 2 | [Build & Optimize a RAG Pipeline](https://github.com/LashawnFofung/RAG-Pipelines/blob/main/src/build_and_optimize_a_rag_pipeline_for_document_retrieval.ipynb) | Semantic retrieval over a dense financial PDF, including calculations | PyMuPDF · MiniLM-L6-v2 · Gemini 2.5 Flash |
+| 3 | [Advanced PDF Retrieval & Optimization](https://github.com/LashawnFofung/RAG-Pipelines/blob/main/src/advanced_pdf_retrieval_and_optimization_with_llamaindex.ipynb) | Higher recall and precision via query expansion, hybrid search (vector + BM25), and cross-encoder reranking | LlamaIndex · BM25 · Sentence Transformers |
+| 4 | [Interactive RAG Chatbot](https://github.com/LashawnFofung/RAG-Pipelines/blob/main/src/optimized_rag_pipeline_with_an_interactive_rag_chatbot_for_document_retrieval.ipynb) | Multi-turn conversation with memory | LlamaIndex ChatEngine · Gemini 2.5 Flash |
+| 5 | [Full RAG Pipeline with Gradio Chatbot](https://github.com/LashawnFofung/RAG-Pipelines/blob/main/Gradio/full_rag_pipeline_with_interactive_gradio_chatbot.ipynb) | Metadata-aware routing for merged multi-document PDFs, plus a web UI | Gemini 2.0 Flash · BGE-small · Gradio |
 
 📄 Sample data used in builds 2 and 4: [Lender Fees Worksheet](https://github.com/LashawnFofung/RAG-Pipelines/blob/main/data/LenderFeesWorksheetNew.pdf)
 
@@ -175,3 +193,7 @@ A hands-on progression from a basic chatbot to a production-style, metadata-awar
 Open to Technical PM and AI PM roles.
 
 👉 **[Connect on LinkedIn](https://www.linkedin.com/in/lashawnfofung/)** · [MBA Portfolio](https://github.com/LashawnFofung/MBA-IT-Management-Portfolio) · [All Repos](https://github.com/LashawnFofung)
+
+---
+
+<p align="center"><sub>Built by Lashawn Fofung · LF™ · Learn. Apply. Grow. Repeat.</sub></p>
